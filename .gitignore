@@ -6,6 +6,10 @@
 /out-tsc
 /bazel-out
 
+# Firebase debug logs
+firebase-debug.log
+
+
 # Node
 /node_modules
 npm-debug.log

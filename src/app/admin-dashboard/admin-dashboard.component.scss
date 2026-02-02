@@ -1,0 +1,37 @@
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #2c3e50; // dark neutral tone
+  margin-bottom: 1rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+
+  // subtle animation
+  animation: fadeInDown 0.6s ease;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #e67e22; // warm orange to highlight info
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: 500;
+
+  // optional background highlight
+  background: rgba(230, 126, 34, 0.1);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+// simple fade-in animation
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

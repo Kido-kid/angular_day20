@@ -1,0 +1,20 @@
+<div>
+  @if (isSignup) {
+    <h2>Sign Up</h2>
+    <input [(ngModel)]="email" placeholder="Email" />
+    <input [(ngModel)]="password" type="password" placeholder="Password" />
+    <button (click)="signup()">Sign Up</button>
+  } @else {
+    <h2>Login</h2>
+    <input [(ngModel)]="email" placeholder="Email" />
+    <input [(ngModel)]="password" type="password" placeholder="Password" />
+    <button (click)="login()">Login</button>
+  }
+  @if(error){{{ error }}}
+
+
+  <!-- Toggle button styled as link -->
+  <button type="button" class="link-btn" (click)="isSignup = !isSignup">
+    {{ isSignup ? 'Already have an account? Login' : 'New user? Sign Up' }}
+  </button>
+</div>
